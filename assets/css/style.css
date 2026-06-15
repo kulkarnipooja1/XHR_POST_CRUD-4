@@ -1,0 +1,34 @@
+
+body {
+    background-color: #ffc0cb;   /* classic pink */
+}
+
+.spinner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-header h3 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-header h3:hover {
+    white-space: normal;
+    overflow: visible;
+}
+.card-header, .card-footer{
+    background-color: #e3f2fd; 
+    color: #1e3a8a;
+}
+.card-body{
+    background-color: #475569;
+    color: white;
+}
